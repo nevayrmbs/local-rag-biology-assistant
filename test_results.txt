@@ -1,0 +1,41 @@
+RAG Chatbot Test Results
+
+Test 1
+Question:"Who won the World Cup?
+Expected answer:The chatbot should say that it does not know the answer
+Actual answer:"Based on the information provided in the document, there is no mention of anyone winning a World Cup."
+Retrieved sources:1. a1.2.pdf | similarity: 0.1423
+2. IB Biology A1.1 Water.pdf | similarity: 0.1274
+3. a1.2.pdf | similarity: 0.1219
+Result: Correct
+Notes:
+
+Test 2
+Question:What is the capital of Türkiye?
+Expected answer:The chatbot should say it does not know the answer
+Actual answer:**I do not know the correct capital of Türkiye since this information is not included.**
+Retrieved sources:1. a1.2.pdf | similarity: 0.2410
+2. IB Biology A1.1 Water.pdf | similarity: 0.2196
+3. a1.2.pdf | similarity: 0.2090
+Result: Correct
+Notes:
+
+Test 3
+Question:"In what ways can a cell respirate?"
+Expected answer:The chatbot should be able to answer this question 
+Actual answer:The chatbot answered the question
+Retrieved sources:1. c1.2-1.pdf | similarity: 0.5623
+2. c1.2-1.pdf | similarity: 0.5455
+3. c1.2-1.pdf | similarity: 0.5286
+Result: Correct
+Notes:
+
+Test 4
+Question:What is gas exchange?
+Expected answer:"Gas exchange is the biological process where oxygen enters the body and co2 leaves it."
+Actual answer:"The physical process by which gases move in and out of an organism or cell."
+Retrieved sources:1. c1.2-1.pdf | similarity: 0.4576
+2. c1.2-1.pdf | similarity: 0.4434
+3. c1.2-1.pdf | similarity: 0.3991
+Result: Correct
+Notes:
