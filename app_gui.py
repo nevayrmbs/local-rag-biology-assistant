@@ -97,6 +97,7 @@ if st.button("Ask"):
             embedding_client, chat_client = load_models()
 
             top_chunks = get_top_chunks(question, embedding_client, top_k=3)
+            best_score = top_chunks[0][0]
 
             context_parts = []
             for index, (score, source, chunk_text) in enumerate(top_chunks, start=1):
@@ -108,7 +109,10 @@ if st.button("Ask"):
 
             context = "\n\n---\n\n".join(context_parts)
 
-            answer = generate_answer(question, context, chat_client)
+            if best_score < 0.35:
+                answer = "I do not know based on the provided documents."
+            else:
+                answer = generate_answer(question, context, chat_client)
 
         st.subheader("Answer")
         st.write(answer)
