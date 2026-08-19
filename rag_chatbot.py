@@ -67,11 +67,11 @@ def main():
     messages = [
         {
             "role": "system",
-            "content": "You are a biology study assistant. Answer using only the provided context. Do not add outside information. Do not invent extra causes. If the answer is not clearly supported by the context, say: I do not know based on the provided documents. Keep the answer short and cite the source number."
+            "content": "You are a biology study assistant. Use only the context. Answer in 2 sentences maximum. Do not use bullet points. Do not add causes unless they are written in the context. If unsure, say: I do not know based on the provided documents."
         },
         {
             "role": "user",
-            "content": f"Context:\n{context}\n\nQuestion:\n{question}"
+            "content": f"Context:\n{context}\n\nQuestion:\n{question}\n\nAnswer with only the direct reason from the context."
         }
     ]
 
